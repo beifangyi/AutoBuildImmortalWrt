@@ -7,7 +7,7 @@
 它是一个工作流。可快速构建 带docker且支持自定义固件大小的 immortalWrt
 > 1、支持自定义固件大小 默认1GB <br>
 > 2、支持预安装docker（可选）<br>
-> 3、目前支持x86-64 和 rockchip 两个平台（后续会增加）<br>
+> 3、目前支持 armsr-armv8、GL.iNet、mediatek-filogic、树莓派、rockchip、sunxi-cortexa53 和 x86-64 平台<br>
 > 4、新增支持MT3000/MT2500/MT6000/B2200（docker可选）<br>
 > 5、新增全志平台R1S、香橙派Zero3等机型的工作流<br>
 > 6、新增用户预设置pppoe拨号功能<br>
